@@ -1,0 +1,16 @@
+{
+  "toolbar": {
+    "name": "The White House Historical Association"
+  },
+  "presidents": {
+    "title": "US Presidents"
+  },
+  "card": {
+    "button": "See Biography",
+    "placeholder": "No image available"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 The White House Association, inc All rights reserved.",
+    "developed": "Developed by"
+  }
+}
